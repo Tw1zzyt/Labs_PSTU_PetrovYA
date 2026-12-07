@@ -1,0 +1,12 @@
+A red fox lives in the forest
+The sky is blue
+A small bird sings
+Programming is a useful skill
+Another line starts with A
+C++ supports functions
+A quiet evening
+Text files store lines
+A new example row
+The last but one line
+A final sample sentence
+End of file contains words
