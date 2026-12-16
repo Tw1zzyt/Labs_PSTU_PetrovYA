@@ -1,5 +1,6 @@
 A small bird sings
 Another line starts with A
 A quiet evening
+The last but one line
 A final sample sentence
 End of file contains words
